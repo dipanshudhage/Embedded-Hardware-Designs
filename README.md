@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/2101b3b3-e450-467b-9cfb-e33aa7eb823d?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Embedded-Hardware-Designs
 
 A collection of KiCad schematics, PCB layouts, 3D renders, STEP models, and hardware design files covering microcontroller boards, power/switching modules, USB-serial interfaces, LED controllers, and analog circuits.
