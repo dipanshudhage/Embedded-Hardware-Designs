@@ -20,6 +20,7 @@ A collection of KiCad schematics, PCB layouts, 3D renders, STEP models, and hard
 | `SMART NODE – ESP32 ROOM CONTROLLER` | ESP32-based room controller hardware design | [Project README](SMART%20NODE%20%E2%80%93%20ESP32%20ROOM%20CONTROLLER/README.md) · `ASSETS/` |
 | `Serial-Basic-CH340C-and-USBC` | USB-C to UART serial interface using CH340C | [Project README](Serial-Basic-CH340C-and-USBC/README.md) · `Assets/` |
 | `TSH82 Configurable Op-Amp Board` | Configurable operational amplifier board using TSH82 | [Project README](TSH82%20Configurable%20Op-Amp%20Board/README.md) · `Assets/` |
+| `STM32-Mini` | Compact STM32 microcontroller board design | [Project README](STM32-Mini/README.md) · `ASSETS/` |
 
 ## Tools & Workflow
 * **EDA Suite:** KiCad (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`)
